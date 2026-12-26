@@ -1,18 +1,18 @@
-# name: contact
-# # label: Contact
-# description: How to reach me
-# quick: true
-# weight: 50
-# intro: Let's build something awesome together!
-# email: hello@gopher.dev
+name: contact
+# label: Contact
+description: How to reach me
+quick: true
+weight: 50
+# intro: abc
+email: tanishkputhran0@gmail.com
 # links:
 #   - label: GitHub
-#     text: https://github.com/gopher
-#     url: https://github.com/gopher
-#   - label: LinkedIn
-#     text: https://linkedin.com/in/gopher
-#     url: https://linkedin.com/in/gopher
-#   - label: X
-#     text: "@gopher"
-#     url: https://x.com/gopher
-# outro: Drop me a line or run the commands above to explore more.
+#     text: https://github.com/tds2k5
+#     url: https://github.com/tds2k5
+  # - label: LinkedIn
+  #   text: https://www.linkedin.com/in/tanishk-puthran/
+  #   url: https://www.linkedin.com/in/tanishk-puthran/
+  # - label: X
+  #   text: "@gopher"
+  #   url: https://x.com/gopher
+outro: Feel free to provide suggestions!

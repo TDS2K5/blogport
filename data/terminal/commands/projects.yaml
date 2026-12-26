@@ -1,35 +1,33 @@
-# name: projects
-# label: Projects
-# description: View my portfolio projects
-# quick: true
-# weight: 40
-# items:
-#   - name: E-Commerce Platform API
-#     type: Work
-#     role: Technical lead — initial design and development
-#     tech:
-#       - Go
-#       - PostgreSQL
-#       - Docker
-#     description: A robust REST API for a scalable e-commerce platform featuring JWT
-#       authentication, Stripe integration, and advanced caching.
-#     url: https://github.com/gopher/ecommerce-api
-#   - name: Real-Time Collaboration Tool
-#     type: Work
-#     role: Co-maintainer
-#     tech:
-#       - React
-#       - WebSockets
-#       - Redis
-#     description: A web-based workspace allowing multiple users to edit documents
-#       simultaneously with low latency.
-#     url: https://demo.example.com/collab
-#   - name: CLI Task Manager
-#     type: Personal
-#     role: Creator & maintianer
-#     tech:
-#       - Go
-#       - SQLite
-#     description: A terminal-based productivity tool to manage daily tasks, track
-#       time, and generate reports.
-#     url: https://github.com/gopher/cli-task
+name: projects
+label: Projects
+description: View my portfolio projects
+quick: true
+weight: 40
+items:
+  - name: TradeLab
+    type: Personal
+    # role: Technical lead — initial design and development
+    tech:
+      - Python (Flask)
+      - SQLite
+      - JavaScript
+    description: Platform to simulate stock trading in a virtual environment. Useful for students who want to learn about stock market operations without risking real money.
+    url: https://tds2k5.pythonanywhere.com
+  - name: Zartan
+    type: Personal
+    # role: Co-maintainer
+    tech:
+      - HTML
+      - CSS
+      - JS
+    description: A premium frontend for a vintage car restoration (restomod) business. Features a design with smooth GSAP scroll animations and a unique split-screen layout.
+    url: https://zartan.vercel.app
+  - name: System Monitor
+    type: Personal
+    # role: Creator & maintianer
+    tech:
+      - Python
+      - SQLite
+      - Docker
+    description: Monitor a system's CPU and memory usage in real-time. CI/CD deployment using Docker and GitHub actions.
+    url: https://system-monitor-em0z.onrender.com
