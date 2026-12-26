@@ -3,7 +3,7 @@ type: activity
 icon: clock
 title: Activity Log
 activityLimit: 20
-lookbackDays: 15
+lookbackDays: 180
 includePosts: true
 postSection: posts
 # items:

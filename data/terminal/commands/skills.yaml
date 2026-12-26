@@ -19,7 +19,7 @@ categories:
     items:
       - FreeSwitch
       - MicroSIP
-      - Linphone
+      - IraVoice
   - key: devops_tools
     items:
       - Docker
