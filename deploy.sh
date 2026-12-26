@@ -13,7 +13,7 @@ git push
 
 echo " Deploying to Oracle VM over Tailscale..."
 # Push the local public/ folder directly to the VM's Nginx folder
-rsync -avz --delete public/ ubuntu@oraclevm:/var/www/html/
+rsync -avz --delete public/ ubuntu@100.100.1.100:/var/www/html/
 
 echo "Deployment completed :)"
 
